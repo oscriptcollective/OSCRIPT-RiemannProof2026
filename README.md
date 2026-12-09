@@ -1,9 +1,6 @@
 # OSCRIPT-RiemannProof2026
 A first consolidation from the ongoing OSCRIPT project (2012–present): its philosophy, the mathematics behind it, and how its patterns connect several areas of physics with established literature and the 2026 proof of the Riemann hypothesis. Includes dated predictions and reproduction scripts. This framework began in and has been an ongoing project since 2012. Recently, the help of AI has helped advance and further research and develop the work. 
 
-
-OSCRIPT: The Edge of Eternity and The Mathematics of the Seam
-Sarah Appel (oscriptcollective), with Claude (Anthropic) as AI research collaborator. December 2026.
 OSCRIPT is a framework developed since 2012 and more recently, the utilization of AI has advanced the project significantly.
 
 This repository presents OSCRIPT's potential physical and mathematical alignments with the 2026 proof of the Riemann hypothesis: where the framework meets the structure of the proof, what it brings that is new, and how it connects the proof to established work across physics.

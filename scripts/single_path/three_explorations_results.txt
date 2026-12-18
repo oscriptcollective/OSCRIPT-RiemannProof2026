@@ -1,0 +1,58 @@
+1. LI'S CRITERION: THE SEAM AS A CIRCLE
+  lambda_1 = 0.023095708966121   (published value 0.0230957089661210)
+  lambda_1  =  0.02309570897   all positive so far: True
+  lambda_2  =  0.09234573523   all positive so far: True
+  lambda_3  =   0.2076389206   all positive so far: True
+  lambda_5  =   0.5755427145   all positive so far: True
+  lambda_10 =    2.279339363   all positive so far: True
+  lambda_15 =    5.045079372   all positive so far: True
+  lambda_20 =    8.769276872   all positive so far: True
+  Every coefficient computed is positive, as the Riemann hypothesis requires.
+  First 200 zeros mapped by z = 1 - 1/rho: distance from centre between 1.000000000000 and 1.000000000000
+  Angles on the circle: first zero 0.07072 rad (about 1/14.13 = 0.07075); 200th zero 0.002523 rad
+  Contribution of the first 200 zero-pairs, sum of 2(1 - cos(n*angle)): n=1: 0.021035, n=2: 0.084102, n=3: 0.189091, n=10: 2.073258, n=20: 7.944988
+  (fraction of lambda_n they supply: n=1 0.911, n=20 0.906; the many zeros further out supply the rest)
+  A zero off the seam at beta=0.6, gamma=14.1347: |z| = 1.000500001, its turns spiral outward and its size passes a million after about n ~ 27,638
+  A zero off the seam at beta=0.6, gamma=1000: |z| = 1.000000100, its turns spiral outward and its size passes a million after about n ~ 138,155,142
+  A zero off the seam at beta=0.51, gamma=14.1347: |z| = 1.000049991, its turns spiral outward and its size passes a million after about n ~ 276,365
+  A zero off the seam at beta=0.51, gamma=1000: |z| = 1.000000010, its turns spiral outward and its size passes a million after about n ~ 1,381,551,409
+  On the circle every turn adds a non-negative residue 1 - cos; off the circle the turns spiral.
+
+2. OLINDROMIC SCALING AS THE DIGITS DOUBLE
+  2a. Palindromic numbers (mirror numbers)
+    2 digits (even): 1 palindromic primes  (11 itself)
+    4 digits (even): 0 palindromic primes
+    6 digits (even): 0 palindromic primes
+    8 digits (even): 0 palindromic primes
+    Every even-length palindrome is a multiple of 11: the mirror confines it.
+     3 digits:     15 of      90 palindromes prime = 0.16667;  random-number expectation adjusted for end digits 0.19302; ratio 0.863
+     5 digits:     93 of     900 palindromes prime = 0.10333;  random-number expectation adjusted for end digits 0.10723; ratio 0.964
+     7 digits:    668 of    9000 palindromes prime = 0.07422;  random-number expectation adjusted for end digits 0.07424; ratio 1.000
+     9 digits:   5172 of   90000 palindromes prime = 0.05747;  random-number expectation adjusted for end digits 0.05677; ratio 1.012
+    11 digits:  42042 of  900000 palindromes prime = 0.04671;  random-number expectation adjusted for end digits 0.04596; ratio 1.016
+    Odd-length palindromes are prime about as often as ordinary numbers of their size
+    (after the end-digit adjustment), so they follow the same halving law per doubling of digits.
+  2b. OSCRIPT's olindromic residue R(n) = n^2 - n + 1
+    Predicted constant (Bateman-Horn) C = 2.2414: residues are prime 2.24 times as often
+    as random numbers of the same size, because only 3 and primes = 1 mod 6 can divide them.
+    n with  6 digits (R(n) has 12 digits): prime fraction 0.08532, predicted 0.08112, measured C = 2.358
+    n with 12 digits (R(n) has 24 digits): prime fraction 0.04110, predicted 0.04056, measured C = 2.271, ratio to previous 0.482
+    n with 24 digits (R(n) has 48 digits): prime fraction 0.02007, predicted 0.02028, measured C = 2.219, ratio to previous 0.488
+    Doubling the digits halves the chance; the residue keeps its own constant, about 2.24.
+    Control: n^2 + 1 has constant 1.3727; the olindromic residue's is larger by 1.633x.
+
+3. THE LAMP NETWORK: ORDER, MEMORY AND TRANSFER
+  8 puzzles, 18 variables at the 4.26 seam; 1,500 lighting orders tried on each
+    puzzle 1: fixed orders cost best    4, median   16, worst    70  | with memory of past lamps: 5
+    puzzle 2: fixed orders cost best    2, median    7, worst    36  | with memory of past lamps: 5
+    puzzle 3: fixed orders cost best    3, median    8, worst    37  | with memory of past lamps: 9
+    puzzle 4: fixed orders cost best    3, median   11, worst    42  | with memory of past lamps: 3
+    puzzle 5: fixed orders cost best    3, median    8, worst    42  | with memory of past lamps: 3
+    puzzle 6: fixed orders cost best    3, median   13, worst    47  | with memory of past lamps: 6
+    puzzle 7: fixed orders cost best    3, median   11, worst    35  | with memory of past lamps: 5
+    puzzle 8: fixed orders cost best    5, median   18, worst    60  | with memory of past lamps: 11
+  A best order, carried to a different puzzle, costs 1.17 x that puzzle's median order (1.00 = no better than chance)
+  The order matters hugely within one puzzle (best to worst varies about tenfold); finding the
+  best order took 1,500 full tries; and a best order does not carry over to another puzzle.
+  Memory (re-weighing the odds after each lamp) usually beats a typical order without any search,
+  but does not reliably find the best one.

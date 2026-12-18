@@ -1,0 +1,26 @@
+A: the vacuum shimmer (lowest-energy state of the coupled triad)
+   g=0.01  quanta in each oscillator at rest-state: 3.606e-06
+   g=0.02  quanta in each oscillator at rest-state: 1.369e-05
+   g=0.04  quanta in each oscillator at rest-state: 4.988e-05
+   g=0.08  quanta in each oscillator at rest-state: 1.708e-04
+   g=0.16  quanta in each oscillator at rest-state: 5.370e-04
+   nonzero at every g: True;  growth power 1.81 (predicted 2)
+
+B: slight imbalance. Oscillator 3 frequency = 1 + d; start |3,3,0>; g = 0.02; times 0..2000
+   d=0.0    shared with osc 3: avg 1.035 quanta, swing 0.537, swing/avg 0.519
+   d=0.002  shared with osc 3: avg 0.967 quanta, swing 0.487, swing/avg 0.503
+   d=0.005  shared with osc 3: avg 0.863 quanta, swing 0.428, swing/avg 0.496
+   d=0.01   shared with osc 3: avg 0.733 quanta, swing 0.351, swing/avg 0.479
+   d=0.02   shared with osc 3: avg 0.553 quanta, swing 0.248, swing/avg 0.448
+   d=0.05   shared with osc 3: avg 0.315 quanta, swing 0.135, swing/avg 0.429
+   d=0.1    shared with osc 3: avg 0.162 quanta, swing 0.077, swing/avg 0.477
+   d=0.3    shared with osc 3: avg 0.044 quanta, swing 0.020, swing/avg 0.452
+   steadiest sharing at d = 0.05  ->  PASS (small nonzero imbalance)
+
+C: patterns vs smear, larger basis (Poisson 0.386, GOE 0.531, even ladder -> 1)
+   three-way g=0.3  <r> = 0.487 +/- 0.035  from 57 converged levels
+   three-way g=1.0  <r> = 0.514 +/- 0.063  from 19 converged levels
+   three-way g=3.0  <r> = 0.358 +/- 0.060  from 10 converged levels
+   pairwise  g=0.3  <r> = 0.522 +/- 0.024  from 112 converged levels
+   pairwise  g=1.0  <r> = 0.545 +/- 0.038  from 48 converged levels
+   pairwise  g=3.0  <r> = 0.629 +/- 0.058  from 13 converged levels

@@ -1,0 +1,40 @@
+primes up to 1e+08: 5761455
+
+        race | mu theory  mu meas  sigma |  a leads Phi(mu/s)
+mod 3: 2 v 1 |         2     2.42   0.68 |   1.0000    0.9998
+mod 4: 3 v 1 |         2     2.39   0.80 |   0.9989    0.9987
+mod 5: 2 v 1 |         2     2.54   1.25 |   0.9773    0.9788
+mod 5: 3 v 4 |         2     2.64   1.23 |   0.9756    0.9841
+mod 5: 2 v 4 |         2     2.72   1.26 |   0.9847    0.9849
+mod 8: 3 v 1 |         4     4.95   1.25 |   1.0000    1.0000
+mod 8: 5 v 1 |         4     5.00   1.44 |   1.0000    0.9997
+mod 8: 7 v 1 |         4     4.84   1.42 |   1.0000    0.9997
+mod 12: 5 v 1 |         4     4.80   1.36 |   1.0000    0.9998
+mod 12: 11 v 1 |         4     4.61   1.06 |   1.0000    1.0000
+mod 7: 3 v 1 |         2     3.02   1.87 |   0.9544    0.9470
+mod 7: 5 v 2 |         2     2.43   1.93 |   0.8677    0.8954
+mod 5: 4 v 1 |         0    -0.18   1.28 |   0.4185    0.4432
+mod 8: 7 v 3 |         0    -0.11   1.54 |   0.4341    0.4710
+mod 12: 7 v 5 |         0    -0.03   1.04 |   0.4614    0.4901
+
+R2 one ratio decides each race:  PASS
+R3 square-vs-square races even:  PASS
+
+races sorted by ratio mu/sigma (imbalance over shimmer):
+   mod 5: 4 v 1   ratio -0.14   team a leads  41.85% of the time
+   mod 8: 7 v 3   ratio -0.07   team a leads  43.41% of the time
+   mod 12: 7 v 5   ratio -0.02   team a leads  46.14% of the time
+   mod 7: 5 v 2   ratio +1.26   team a leads  86.77% of the time
+   mod 7: 3 v 1   ratio +1.62   team a leads  95.44% of the time
+   mod 5: 2 v 1   ratio +2.03   team a leads  97.73% of the time
+   mod 5: 3 v 4   ratio +2.15   team a leads  97.56% of the time
+   mod 5: 2 v 4   ratio +2.17   team a leads  98.47% of the time
+   mod 4: 3 v 1   ratio +3.00   team a leads  99.89% of the time
+   mod 8: 7 v 1   ratio +3.41   team a leads 100.00% of the time
+   mod 8: 5 v 1   ratio +3.47   team a leads 100.00% of the time
+   mod 12: 5 v 1   ratio +3.53   team a leads 100.00% of the time
+   mod 3: 2 v 1   ratio +3.58   team a leads 100.00% of the time
+   mod 8: 3 v 1   ratio +3.96   team a leads 100.00% of the time
+   mod 12: 11 v 1   ratio +4.35   team a leads 100.00% of the time
+
+Cabibbo check: sqrt(m_d/m_s) = 0.2236  vs  |V_us| = 0.2243  (-0.3%)

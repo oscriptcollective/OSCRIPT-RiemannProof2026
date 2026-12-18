@@ -1,0 +1,41 @@
+1. PRIMES: SURVIVAL COMPOUNDED OVER SHELLS
+  survive every prime up to     1,000: 0.080965   e^-gamma / ln x = 0.081280
+  survive every prime up to    10,000: 0.060885   e^-gamma / ln x = 0.060960
+  survive every prime up to   100,000: 0.048753   e^-gamma / ln x = 0.048768
+  survive every prime up to 1,000,000: 0.040638   e^-gamma / ln x = 0.040640
+  survive every prime up to 10,000,000: 0.034834   e^-gamma / ln x = 0.034834
+  Each prime removes a share 1/p; compounded, the survivors thin as 1/ln x (Mertens, 1874).
+
+2. 1/DENSITY AGAINST LOG-TIME t = ln(size)
+  all numbers                 : 1/density = -3.17 + 1.109 t   -> constant C = 1/slope = 0.90
+  olindromic residue n^2-n+1  : 1/density = -1.32 + 0.452 t   -> constant C = 1/slope = 2.21
+  Both are straight lines in log-time. The slope is each system's shell constant.
+
+3. THE STRONG FORCE: THE SAME LAW, AND WHERE IT CLOSES
+  at          2 GeV: alpha_s = 0.2677   (1/alpha_s =   3.74)
+  at          5 GeV: alpha_s = 0.2028   (1/alpha_s =   4.93)
+  at         10 GeV: alpha_s = 0.1731   (1/alpha_s =   5.78)
+  at       91.2 GeV: alpha_s = 0.1180   (1/alpha_s =   8.47)
+  at      1e+03 GeV: alpha_s = 0.0892   (1/alpha_s =  11.21)
+  at      1e+16 GeV: alpha_s = 0.0224   (1/alpha_s =  44.56)
+  slope of 1/alpha_s per unit of ln(energy), 5 flavours: b/2pi = 1.220  (b = 11 - 2nf/3 = 7.667)
+  The constant b counts what the field carries: gluons add 11 (antiscreening), each quark flavour removes 2/3.
+  Followed down with 3 light flavours, 1/alpha_s reaches zero at Lambda = 143 MeV (one-loop).
+  Proton mass 938 MeV = 6.6 x Lambda.  Mass appears where the logarithmic running closes.
+  (One-loop is approximate: two-loop running gives the standard Lambda of about 330 MeV for 3 flavours.)
+
+4. SCREENING CLOSES THE OTHER WAY
+  Electromagnetism screens (b < 0): 1/alpha falls as energy rises and would reach zero far ABOVE,
+  at about 10^277 GeV with the electron alone (the Landau pole): never reached, beyond any physical scale.
+  Antiscreening (CON in OSCRIPT's polarity) closes downward and makes mass; screening (PRO) closes upward, out of reach.
+
+5. THE SCALE-BUILDING FORMULA
+  If strength g runs as  dg/dt = -b g^2  with t = ln(scale), then  1/g(t) = 1/g0 + b (t - t0),
+  and the scale where 1/g reaches zero is   M = mu0 * exp( -1 / (b * g0) ).
+  For QCD (g = alpha_s / 2pi):              Lambda = mu * exp( -2pi / (b * alpha_s(mu)) ).
+  alpha_s(MZ) = 0.100 -> Lambda(5 flavours, one-loop) =   25.2 MeV
+  alpha_s(MZ) = 0.118 -> Lambda(5 flavours, one-loop) =   87.8 MeV
+  alpha_s(MZ) = 0.130 -> Lambda(5 flavours, one-loop) =  166.7 MeV
+  A 10% change in the coupling moves the mass scale by a factor of about 2-3: mass is exponentially
+  sensitive to the shell constant and the starting strength, which is why a small coupling can make
+  a scale 19 decades below the Planck mass.

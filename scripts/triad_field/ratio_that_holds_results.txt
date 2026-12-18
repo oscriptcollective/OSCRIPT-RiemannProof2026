@@ -1,0 +1,21 @@
+U1 toy triad: sharing against detuning
+   g=0.02: width 0.0274
+   g=0.04: width 0.0524
+   width ratio when bond doubles: 1.91 (predicted 2)  -> PASS
+
+U2 solar neutrinos: survival probability (1 = no sharing)
+     pp  0.27 MeV  matter/vacuum imbalance  0.05  predicted 0.541  measured 0.57 +/- 0.09  ok
+    7Be  0.86 MeV  matter/vacuum imbalance  0.17  predicted 0.520  measured 0.53 +/- 0.05  ok
+    pep  1.44 MeV  matter/vacuum imbalance  0.29  predicted 0.497  measured 0.43 +/- 0.11  ok
+     8B  8.10 MeV  matter/vacuum imbalance  1.64  predicted 0.330  measured 0.37 +/- 0.08  ok
+   -> PASS
+
+U3 quark mixing as sqrt(light/heavy)
+   Cabibbo: sqrt(m_d/m_s) = 0.2236 vs |V_us| 0.2243  (-0.3%)
+   -> Cabibbo PASS
+
+U4 perfect balance (D = 0): K0/anti-K0 and B0/anti-B0 have equal masses (CPT), so the rule
+   predicts complete sharing: the observed states K_S, K_L are 50/50 mixtures, and B0 mesons
+   oscillate fully into anti-B0. Known; listed as the balance end of the curve.
+
+Summary: {'U1': np.True_, 'U2': True, 'U3': True}

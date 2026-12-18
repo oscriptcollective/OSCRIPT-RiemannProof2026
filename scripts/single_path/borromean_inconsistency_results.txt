@@ -1,0 +1,32 @@
+1. 2-SAT: CONTRADICTIONS ARE THIN CHAINS
+  n=  20: smallest contradictory core   8 rules, touching  32.5% of the variables
+  n=  40: smallest contradictory core   9 rules, touching  20.0% of the variables
+  n=  80: smallest contradictory core  14 rules, touching  16.2% of the variables
+  n= 160: smallest contradictory core  16 rules, touching   9.4% of the variables
+  n= 320: smallest contradictory core  19 rules, touching   5.5% of the variables
+  Core grows only as n^0.34; it touches a shrinking share of the puzzle. Every step is a pair (width 2).
+
+2. 3-SAT: CONTRADICTIONS THAT INVOLVE THE WHOLE
+  n=  10: smallest contradictory core  18 rules, touching 100.0% of the variables
+  n=  20: smallest contradictory core  32 rules, touching  90.0% of the variables
+  n=  30: smallest contradictory core  50 rules, touching  93.3% of the variables
+  n=  40: smallest contradictory core  71 rules, touching  90.0% of the variables
+  n=  50: smallest contradictory core  95 rules, touching  93.0% of the variables
+  Core grows as n^1.02: in proportion to the whole puzzle, and it touches almost every variable.
+  Every proper part of such a core is satisfiable; only the whole is contradictory. That is a
+  Borromean inconsistency, and it spans the puzzle.
+
+3. WIDTH (variables held at once) at small sizes
+  widths found: [3] across 73 puzzles of 12-20 variables
+  At these small sizes width 3 still suffices. The theorem that random 3-SAT needs width growing in
+  proportion to n (Ben-Sasson and Wigderson, 2001; wide refutations force exponentially long ones)
+  concerns larger puzzles than a laptop can saturate. Measured here: the core's spread, not yet its width.
+
+4. AT THE SEAM: WHAT SHARE OF THE PUZZLE THE CONTRADICTION USES (n = 40)
+  ratio  4.3: unsolvable  37.8%; core = 43.9% of rules, touching  93.8% of variables
+  ratio  4.6: unsolvable  93.3%; core = 38.6% of rules, touching  91.3% of variables
+  ratio  5.0: unsolvable  93.3%; core = 33.0% of rules, touching  87.5% of variables
+  ratio  6.0: unsolvable 100.0%; core = 26.0% of rules, touching  87.5% of variables
+  ratio  8.0: unsolvable 100.0%; core = 16.6% of rules, touching  78.8% of variables
+  ratio 10.0: unsolvable 100.0%; core = 11.1% of rules, touching  72.5% of variables
+  Near the seam the contradiction spans nearly everything; far past it, it narrows.

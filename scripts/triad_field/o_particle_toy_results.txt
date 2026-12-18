@@ -1,0 +1,9 @@
+P1 (classical): force on x3 from V3 is -2 g x1^2 x2^2 x3, which is 0 whenever x3 = 0 and
+    its velocity is 0, so oscillator 3 stays exactly at rest forever.  PASS by exact algebra.
+
+P2 (quantum): start with 3 quanta in oscillators 1 and 2, oscillator 3 in its ground state.
+   g=0.005  largest energy reaching oscillator 3: <n3> = 1.161e+00 quanta
+   g=0.01   largest energy reaching oscillator 3: <n3> = 1.579e+00 quanta
+   g=0.02   largest energy reaching oscillator 3: <n3> = 1.742e+00 quanta
+   g=0.04   largest energy reaching oscillator 3: <n3> = 1.658e+00 quanta
+   energy reaches the resting oscillator at every coupling: True

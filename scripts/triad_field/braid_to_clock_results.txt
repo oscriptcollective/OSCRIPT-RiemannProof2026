@@ -1,0 +1,22 @@
+braid relation s1 s2 s1 = s2 s1 s2 holds: True
+Q1: image size 24 (2T has 24); full twist -> -1; two full twists -> +1  -> PASS
+
+2T has 8 elements of order 1, 2 or 4 (the quaternion group Q8 = {+-1, +-i, +-j, +-k})
+Q2: fermion braid s1 s2^-1 -> order 4, square = -1: True, in Q8: True  -> PASS
+Q3: mirror braid s1^-1 s2 -> order 4; different element: True; the inverse (simply reversed): False; same conjugacy class: True
+    -> PASS
+
+The Borromean family (s1 s2^-1)^k in 2T:
+   k=1: quaternion unit
+   k=2: -1  (figure-eight knot)
+   k=3: quaternion unit  (Borromean rings)
+   k=4: +1
+   k=5: quaternion unit
+   k=6: -1
+
+Q4: combined image in 2T x S3 has 144 elements (the product has 144)  -> PASS
+    (Group theory, Goursat's lemma: 2T and S3 share no nontrivial quotient, so any image that
+     covers both factors must be the whole product. The count confirms it.)
+
+Note: 2T x S3 has 144 elements but is not the cyclic group Z/144 of clock positions;
+its largest element order is 6 in 2T and 3 in S3, so no single position-step generates it.

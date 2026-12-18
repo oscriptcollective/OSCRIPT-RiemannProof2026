@@ -1,0 +1,21 @@
+SELF-CHECKS
+  [13, 61, 937] = -1   (published: -1, the 'mod 2 Borromean primes')
+  symmetric in all 6 orders for 60 of 60 triples tested
+
+CENSUS: primes = 1 mod 4 below 400, triples that are pairwise unlinked
+  pairwise-unlinked triples: 802;  Borromean (linked as three): 419  (52.2%)
+  smallest Borromean triples: [(13, 17, 53), (13, 29, 53), (5, 41, 61), (37, 41, 73), (17, 53, 89), (61, 73, 97)]
+
+OSCRIPT TESTS
+  lanes mod 6 (count of 6k+1 primes in the triple):
+    0:   55 Borromean of   113  =  48.7%
+    1:  187 Borromean of   338  =  55.3%
+    2:  139 Borromean of   277  =  50.2%
+    3:   38 Borromean of    74  =  51.4%
+  sum of the three primes mod 3:
+    0:   93 Borromean of   187  =  49.7%
+    1:  139 Borromean of   277  =  50.2%
+    2:  187 Borromean of   338  =  55.3%
+  144-clock: Borromean share by clock position ranges 45.1% to 61.4% (overall 52.2%)
+  Is the clock pattern more uneven than chance? shuffle test p = 0.87
+  (p well above 0.05 means the Borromean triples are spread over the clock as chance would spread them)

@@ -1,0 +1,59 @@
+A. DOUBLING THE DIGITS
+   3 digits: prime density 0.13100 (theory 1/ln x = 0.14476), mean gap   7.62 (theory ln x =   6.91)
+   6 digits: prime density 0.07223 (theory 1/ln x = 0.07238), mean gap  13.83 (theory ln x =  13.82)
+  12 digits: prime density 0.03617 (theory 1/ln x = 0.03619), mean gap  27.63 (theory ln x =  27.63)
+  24 digits: prime density 0.01852 (theory 1/ln x = 0.01810), mean gap  53.99 (theory ln x =  55.26)
+  3->6 digits: density ratio 0.551, gap ratio 1.814
+  6->12 digits: density ratio 0.501, gap ratio 1.998
+  12->24 digits: density ratio 0.512, gap ratio 1.954
+  Doubling the digits halves the chance of being prime and doubles the gaps.
+
+B. SQUARE-ROOT BALANCE (primes 'as random as possible')
+  Mertens M(x) = sum of mu(n): max |M(x)|/sqrt(x) for 1e3 < x < 1e7 = 0.472
+  Same positions, fair coin flips: max |S(x)|/sqrt(x) = 1.228
+  |psi(x) - x| / sqrt(x): max for 1e3 < x < 1e7 = 0.777  (RH: stays below about log^2 x)
+  The primes' leftover grows like the square root, the size of a random walk.
+
+C. THE CLIFF FROM TWO TO THREE (at each problem's own critical ratio)
+  2-SAT, plain search (no memory): median lamps lit by n = 20:7, 40:13, 60:17, 80:23, 100:27   growth per variable x1.016
+  3-SAT, plain search (no memory): median lamps lit by n = 20:9, 30:16, 40:22, 50:34, 60:46   growth per variable x1.041
+  2-SAT grows like a polynomial; 3-SAT multiplies by about x1.041 per added variable.
+
+   Path memory (learning from past lamps; CDCL / MiniSat)
+  2-SAT with learning: median conflicts by n = 100:0, 200:0, 400:0, 800:0   growth per variable x1.0000
+  3-SAT with learning: median conflicts by n = 50:30, 100:405, 150:2325, 200:20897, 250:189265   growth per variable x1.0436
+  Learning from past choices cuts the cost enormously, but for three it still grows exponentially.
+
+D. THE SEAM: 3-SAT HARDNESS AGAINST CLAUSES PER VARIABLE (n = 150, with learning)
+  ratio 2.00: solvable 100.0%   median conflicts 0
+  ratio 2.50: solvable 100.0%   median conflicts 1
+  ratio 3.00: solvable 100.0%   median conflicts 5
+  ratio 3.50: solvable 100.0%   median conflicts 37
+  ratio 4.00: solvable  93.3%   median conflicts 419
+  ratio 4.50: solvable  13.3%   median conflicts 2301
+  ratio 5.00: solvable   0.0%   median conflicts 1220
+  ratio 5.50: solvable   0.0%   median conflicts 726
+  ratio 6.00: solvable   0.0%   median conflicts 487
+  ratio 6.50: solvable   0.0%   median conflicts 341
+  ratio 7.00: solvable   0.0%   median conflicts 296
+  ratio 4.25: solvable  36.7%   median conflicts 2989
+  Hardness peaks near ratio 4.25, where solvable and unsolvable meet (theory: 4.27).
+
+E. WHERE PAIRS CANCEL, THREE IS EASY AGAIN: 3-XOR-SAT
+  n=100: by mirror (parity algebra)    2.5 ms   by path (search with learning) 59 conflicts
+  n=200: by mirror (parity algebra)    9.0 ms   by path (search with learning) 422 conflicts
+  n=300: by mirror (parity algebra)   29.3 ms   by path (search with learning) 5214 conflicts
+  n=400: by mirror (parity algebra)   28.2 ms   by path (search with learning) 16048 conflicts
+  n=500: by mirror (parity algebra)   47.9 ms   by path (search with learning) 30592 conflicts
+  The same problem is easy when its cancellation is used, and hard when walked lamp by lamp.
+
+F. 'ALL AT ONCE': QUANTUM SEARCH (two mirrors make a turn)
+  N =     16 lamps: quantum finds it in    3 steps (success 0.9613); one-path search needs about 8 on average
+  N =     64 lamps: quantum finds it in    6 steps (success 0.9966); one-path search needs about 32 on average
+  N =    256 lamps: quantum finds it in   12 steps (success 0.9999); one-path search needs about 128 on average
+  N =   1024 lamps: quantum finds it in   25 steps (success 0.9995); one-path search needs about 512 on average
+  N =   4096 lamps: quantum finds it in   50 steps (success 0.9999); one-path search needs about 2048 on average
+  N =  16384 lamps: quantum finds it in  100 steps (success 1.0000); one-path search needs about 8192 on average
+  N =  65536 lamps: quantum finds it in  201 steps (success 1.0000); one-path search needs about 32768 on average
+  N = 262144 lamps: quantum finds it in  402 steps (success 1.0000); one-path search needs about 131072 on average
+  Quantum steps grow as N^0.506: exactly the square root. 'All at once' meets the search halfway.

@@ -1,0 +1,47 @@
+Controls
+
+unknot s1 s2: word=[1, 2]
+  components=1  writhe=2  pairwise linking=none (single component)
+  Jones (in t): {0.0: 1}
+  crossing number (Jones span) = 0   own mirror (no handedness) = True
+
+trefoil (s1 s2)^2, a knot with handedness: word=[1, 2, 1, 2]
+  components=1  writhe=4  pairwise linking=none (single component)
+  Jones (in t): {1.0: 1, 3.0: 1, 4.0: -1}
+  crossing number (Jones span) = 3   own mirror (no handedness) = False
+
+3-component unlink (empty braid): word=[]
+  components=3  writhe=0  pairwise linking=none (single component)
+  Jones (in t): {-1.0: 1, 0.0: 2, 1.0: 1}
+  crossing number (Jones span) = 2   own mirror (no handedness) = True
+
+The Borromean family (s1 s2^-1)^k
+
+k=1: word=[1, -2]
+  components=1  writhe=0  pairwise linking=none (single component)
+  Jones (in t): {0.0: 1}
+  crossing number (Jones span) = 0   own mirror (no handedness) = True
+
+k=2: word=[1, -2, 1, -2]
+  components=1  writhe=0  pairwise linking=none (single component)
+  Jones (in t): {-2.0: 1, -1.0: -1, 0.0: 1, 1.0: -1, 2.0: 1}
+  crossing number (Jones span) = 4   own mirror (no handedness) = True
+
+k=3: word=[1, -2, 1, -2, 1, -2]
+  components=3  writhe=0  pairwise linking={(0, 1): 0.0, (0, 2): 0.0, (1, 2): 0.0}
+  Jones (in t): {-3.0: -1, -2.0: 3, -1.0: -2, 0.0: 4, 1.0: -2, 2.0: 3, 3.0: -1}
+  crossing number (Jones span) = 6   own mirror (no handedness) = True
+
+k=4: word=[1, -2, 1, -2, 1, -2, 1, -2]
+  components=1  writhe=0  pairwise linking=none (single component)
+  Jones (in t): {-4.0: 1, -3.0: -4, -2.0: 6, -1.0: -7, 0.0: 9, 1.0: -7, 2.0: 6, 3.0: -4, 4.0: 1}
+  crossing number (Jones span) = 8   own mirror (no handedness) = True
+
+k=5: word=[1, -2, 1, -2, 1, -2, 1, -2, 1, -2]
+  components=1  writhe=0  pairwise linking=none (single component)
+  Jones (in t): {-5.0: -1, -4.0: 5, -3.0: -10, -2.0: 15, -1.0: -19, 0.0: 21, 1.0: -19, 2.0: 15, 3.0: -10, 4.0: 5, 5.0: -1}
+  crossing number (Jones span) = 10   own mirror (no handedness) = True
+
+=== Predictions ===
+P1 two cancel, three hold: PASS  (pairwise linking [0.0, 0.0, 0.0], linked as three: True)
+P2 family carries no handedness: True (control trefoil own mirror: False) -> the 16th state cannot come from this family

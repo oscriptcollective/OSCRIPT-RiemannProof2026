@@ -1,0 +1,26 @@
+N1: lone triad: lowest energy -0.750, 4 lowest states, net spin 0.50
+    lone pair:  lowest energy -0.750, 1 lowest state,  net spin 0.00
+    -> PASS
+
+K = 0.5: two linked triads (1 lowest states)
+   bond strength (spin correlation, -0.75 = perfect pair):
+     the two unlinked strands of a triad: -0.750
+     linked strand with its own triad:     +0.000, -0.000
+     linked strand across the link:        -0.750
+   entanglement (concurrence, 1 = maximal): unlinked pair 1.000; linked strand inside 0.000, 0.000; across 1.000
+   binding per link: triads 0.3750   pairs 0.0264   ratio 14.2
+
+K = 1.0: two linked triads (1 lowest states)
+   bond strength (spin correlation, -0.75 = perfect pair):
+     the two unlinked strands of a triad: -0.750
+     linked strand with its own triad:     -0.000, +0.000
+     linked strand across the link:        -0.750
+   entanglement (concurrence, 1 = maximal): unlinked pair 1.000; linked strand inside 0.000, 0.000; across 1.000
+   binding per link: triads 0.7500   pairs 0.1160   ratio 6.5
+
+N2 two pair, one reaches out: PASS
+N3 triads bind, pairs barely: PASS
+N4 monogamy, linked strand entangled outward: PASS
+
+Ring of four triads (each linked to both neighbours, K = 1): 1 lowest states, binding per link 0.4700
+   in each triad, strands 0 and 2 carry links and strand 1 is free. Bonds: (0,1) -0.350, (1,2) -0.350, (0,2) +0.020, across (2,3) -0.540
